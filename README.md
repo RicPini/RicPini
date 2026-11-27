@@ -26,4 +26,4 @@ An open-source framework for **deterministic circuit probing directly on LLM wei
 ---
 
 #### Core Stack
-`Python` · `PyTorch` · `Hugging Face Transformers` · `vLLM` · `Ollama` · `Systems Architecture` · `Qwen` · `Llama` · `Gemini` · `Google AI Studio` · `DeepSeek` · `vLLM`
+`Python` · `PyTorch` · `Hugging Face Transformers` · `vLLM` · `Ollama` · `Systems Architecture` · `Qwen` · `Llama` · `Gemini` · `Google AI Studio` · `DeepSeek`
