@@ -65,6 +65,6 @@
 
 <div align="center">
 
-*"Determinism is not a limitation — it is the foundation of reproducibility."*
+*"Read the weights. Skip the guesswork."*
 
 </div>
