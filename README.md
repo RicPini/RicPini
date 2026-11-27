@@ -3,14 +3,7 @@
 
 Focusing on **deterministic mechanistic interpretability** and **high-throughput quantitative systems**.
 
-[![AI Lounge](https://shields.io)](https://ai.lounge.ai/@ricpini)
-[![Hugging Face](https://shields.io)](https://huggingface.co/RicPini)
-[![ORCID](https://shields.io)](https://orcid.org/0009-0006-4204-1566)
-[![OpenReview](https://shields.io)](https://openreview.net/profile?id=%7ERiccardo_Pini1)
-[![Google Scholar](https://shields.io)](https://scholar.google.com/citations?user=qWYsjlwAAAAJ&hl=en)
-[![SSRN](https://shields.io)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7758764)
-[![Figshare](https://shields.io)](https://figshare.com/authors/Riccardo_Pini/24598230)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/riccardo-pini-4b3763437)
+[![AI Lounge](https://shields.io)](https://ai.lounge.ai/@ricpini) · [![Hugging Face](https://shields.io)](https://huggingface.co/RicPini) · [![ORCID](https://shields.io)](https://orcid.org/0009-0006-4204-1566) · [![OpenReview](https://shields.io)](https://openreview.net/profile?id=%7ERiccardo_Pini1) · [![Google Scholar](https://shields.io)](https://scholar.google.com/citations?user=qWYsjlwAAAAJ&hl=en) · [![SSRN](https://shields.io)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7758764) · [![Figshare](https://shields.io)](https://figshare.com/authors/Riccardo_Pini/24598230) · [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/riccardo-pini-4b3763437)
 
 ---
 
