@@ -1,8 +1,6 @@
 <div align="center">
 
-# Riccardo Pini
-
-### Systems Architect & Independent AI Researcher
+# Systems Architect & Independent AI Researcher
 📍 Rome, Italy
 
 *Advancing **deterministic mechanistic interpretability** and **high-throughput quantitative systems**.*
@@ -62,9 +60,3 @@
 </div>
 
 ---
-
-<div align="center">
-
-*"Read the weights. Skip the guesswork."*
-
-</div>
